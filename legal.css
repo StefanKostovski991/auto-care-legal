@@ -1,7 +1,7 @@
 :root {
-  --blue: #0b55f5;
-  --blue-deep: #0629a8;
-  --cyan: #13d5f5;
+  --blue: #0b43e8;
+  --blue-deep: #0828d0;
+  --cyan: #2cc7fb;
   --ink: #081630;
   --muted: #60718c;
   --line: #dce7f5;
@@ -28,7 +28,7 @@ a:hover { color: var(--blue-deep); }
   overflow: hidden;
   padding: 28px 22px 68px;
   color: var(--white);
-  background: linear-gradient(135deg, #0629a8 0%, #0b55f5 48%, #0e9cff 78%, #13d5f5 100%);
+  background: linear-gradient(135deg, #061aa0 0%, #0828d0 38%, #0d76fa 72%, #2cc7fb 100%);
 }
 .hero::before,
 .hero::after {
